@@ -30,7 +30,7 @@ jobs:
             compose-file: ./docker-compose.yaml
             up-flags: -d
 
-            - name: Run test for empty array scenario
+      - name: Run test for empty array scenario
         run: npx playwright test tests/empty-array.test.ts
 
       - name: Run remaining tests
